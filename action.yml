@@ -1,0 +1,13 @@
+name: pr-pilot
+description: AI-ready pull request reviewer with focused comments and a score.
+inputs:
+  api_key:
+    description: Anthropic API key. Optional for deterministic offline mode.
+    required: false
+  focus:
+    description: Comma-separated review focus areas.
+    required: false
+    default: security,performance,clean-code
+runs:
+  using: docker
+  image: Dockerfile
